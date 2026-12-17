@@ -9,4 +9,10 @@ export class AuthServiceController {
   getHello(): string {
     return this.authServiceService.getHello();
   }
+
+  @Get('send-event')
+  sendRegisteredEvent() {
+    this.authServiceService.sendRegisteredEvent();
+    return 'Event sent!';
+  }
 }
